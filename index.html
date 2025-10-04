@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+</head>
+<body>
+    <h1>SBA5</h1>
+    <section class="post-form-section">
+    <form id="post-form">
+      
+        <div class="form-group">
+            <label for="post-title">Title:</label>
+            <input type="text" id="post-title" name="title" required>
+            <span id="title-error" class="error-message"></span>
+        </div>
+
+        <div class="form-group">
+            <label for="post-content">Content:</label>
+            <textarea id="post-content" name="content" rows="6" required></textarea>
+            <span id="content-error" class="error-message"></span>
+        </div>
+
+
+        <button type="submit" id="submit-button">add Post</button>
+    </form>
+</section>
+
+<hr>
+
+<section class="post-list-section">
+    <h2>Recent Posts</h2>
+    <div id="posts-container" class="posts-container">
+    </div>
+</section>
+
+</body>
+</html>
